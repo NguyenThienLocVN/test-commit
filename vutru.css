@@ -1,0 +1,15 @@
+body { background: #000; display: flex; justify-content: center; align-items: center; height: 100vh; }
+.mattroi { width: 100px; height: 100px; border-radius: 100%;
+background: radial-gradient(circle, yellow, red); box-shadow: 0 0 20px 20px orange; animation: mattroi 0.5s infinite alternate; position: absolute; }
+
+.diacau { width: 50px; }
+
+@keyframes mattroi {
+    0% {box-shadow: 0 0 20px 20px orange;}
+    100% {box-shadow: 0 0 20px 5px orange; transform: scale(0.8);}
+}
+
+.quydao {width: 250px; height: 250px; animation: quydao 2s infinite linear; position: absolute;}
+@keyframes quydao {
+    100% { transform: rotate(360deg); }
+}
